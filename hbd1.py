@@ -163,7 +163,7 @@ PAGE = r'''<!doctype html>
 	<p class="tagline">a birthday cryptic</p>
 	<section class="clue-card" aria-label="Today's cryptic clue">
 		<p class="clue-label">birthday clue</p>
-		<p class="clue">A gay party before being mostly stuffed with arrogance.</p>
+		<p class="clue">A gay party before being mostly stuffed with arrogance. (8)</p>
 	</section>
 	<div class="answer" role="group" aria-label="Your answer">
 		<input class="letter" aria-label="Letter 1" maxlength="1" autocomplete="off" autofocus>
