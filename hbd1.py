@@ -180,9 +180,9 @@ PAGE = r'''<!doctype html>
 		<button id="check" type="button" disabled>check</button>
 	</div>
 	<div id="hint-options" class="hint-options" aria-label="Hint options" hidden>
+		<button type="button" data-hint="indicators">indicators</button>
 		<button type="button" data-hint="definition">definition</button>
 		<button type="button" data-hint="fodder">fodder</button>
-		<button type="button" data-hint="indicators">indicators</button>
 	</div>
 	<p id="message" role="status" aria-live="polite"></p>
 </main>
@@ -192,9 +192,9 @@ PAGE = r'''<!doctype html>
 	const check = document.getElementById('check');
 	const hintOptions = document.getElementById('hint-options');
 	const hintTexts = {
-		definition: 'What a display of arrogance.',
-		fodder: 'Our fodder here is “A gay party” and “stuffed”. We need to come up with alternate words for both of them and form an answer as directed by the indicators.',
 		indicators: 'Our indicator is “before” and “mostly”. One of them is a position indicator, which tells us where a neighbouring fodder will be with respect to the other. The other is a selection indicator - telling us to consider a part of the fodder.'
+		fodder: 'Our fodder here is “A gay party” and “stuffed”. We need to come up with alternate words for both of them and form an answer as directed by the indicators.',
+		definition: 'What a display of arrogance.',
 	};
 
 	function updateCheck() {
@@ -236,7 +236,7 @@ PAGE = r'''<!doctype html>
 
 	check.addEventListener('click', () => {
 		const answer = cells.map(cell => cell.value).join('');
-		message.textContent = answer === 'PRIDEFUL' ? '<confetti placeholder>' : 'Gandalf softly whispered, "You shall not pass."';
+		message.textContent = answer === 'PRIDEFUL' ? 'confetti.' : 'Gandalf softly whispered, "You shall not pass."';
 	});
 
 	updateCheck();
