@@ -163,7 +163,7 @@ PAGE = r'''<!doctype html>
 	<p class="tagline">a birthday cryptic</p>
 	<section class="clue-card" aria-label="Today's cryptic clue">
 		<p class="clue-label">birthday clue</p>
-		<p class="clue">Private investigator vanishes while tampering with empirical evidence for God? (7)</p>
+		<p class="clue">A gay party before being mostly stuffed with arrogance.(8)</p>
 	</section>
 	<div class="answer" role="group" aria-label="Your answer">
 		<input class="letter" aria-label="Letter 1" maxlength="1" autocomplete="off" autofocus>
@@ -192,9 +192,9 @@ PAGE = r'''<!doctype html>
 	const check = document.getElementById('check');
 	const hintOptions = document.getElementById('hint-options');
 	const hintTexts = {
-		definition: 'xxPLACEHOLDER1xx',
-		fodder: 'xxPLACEHOLDER2xx',
-		indicators: 'xxPLACEHOLDER3xx'
+		definition: 'What a display of arrogance.',
+		fodder: 'Our fodder here is “A gay party” and “stuffed”. We need to come up with alternate words for both of them and form an answer as directed by the indicators.',
+		indicators: 'Our indicator is “before” and “mostly”. One of them is a position indicator, which tells us where a neighbouring fodder will be with respect to the other. The other is a selection indicator - telling us to consider a part of the fodder.'
 	};
 
 	function updateCheck() {
@@ -236,7 +236,7 @@ PAGE = r'''<!doctype html>
 
 	check.addEventListener('click', () => {
 		const answer = cells.map(cell => cell.value).join('');
-		message.textContent = answer === 'ABCDEFGH' ? 'confetti.' : 'Not quite. Give it another go!';
+		message.textContent = answer === 'PRIDEFUL' ? '<confetti placeholder>' : 'Gandalf softly whispered, "You shall not pass."';
 	});
 
 	updateCheck();
