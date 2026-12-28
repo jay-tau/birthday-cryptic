@@ -192,9 +192,9 @@ PAGE = r'''<!doctype html>
 	const check = document.getElementById('check');
 	const hintOptions = document.getElementById('hint-options');
 	const hintTexts = {
-		definition: 'xxPLACEHOLDER1xx',
-		fodder: 'xxPLACEHOLDER2xx',
-		indicators: 'xxPLACEHOLDER3xx'
+		definition: 'what a display of arrogance.',
+		fodder: '<a gay party> aka and <stuffed with> aka',
+		indicators: 'before for position/placement and mostly for how much of the word'
 	};
 
 	function updateCheck() {
@@ -236,7 +236,7 @@ PAGE = r'''<!doctype html>
 
 	check.addEventListener('click', () => {
 		const answer = cells.map(cell => cell.value).join('');
-		message.textContent = answer === 'ABCDEFGH' ? 'confetti.' : 'Not quite. Give it another go!';
+		message.textContent = answer === 'PRIDEFUL' ? '<confetti placeholder>' : 'Gandalf softly whispered, "You shall not pass."';
 	});
 
 	updateCheck();
