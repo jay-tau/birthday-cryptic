@@ -180,9 +180,10 @@ PAGE = r'''<!doctype html>
 		<button id="check" type="button" disabled>check</button>
 	</div>
 	<div id="hint-options" class="hint-options" aria-label="Hint options" hidden>
-		<button type="button" data-hint="definition">definition</button>
-		<button type="button" data-hint="fodder">fodder</button>
 		<button type="button" data-hint="indicators">indicators</button>
+		<button type="button" data-hint="fodder">fodder</button>
+		<button type="button" data-hint="definition">definition</button>
+
 	</div>
 	<p id="message" role="status" aria-live="polite"></p>
 </main>
@@ -192,9 +193,9 @@ PAGE = r'''<!doctype html>
 	const check = document.getElementById('check');
 	const hintOptions = document.getElementById('hint-options');
 	const hintTexts = {
-		definition: 'The definition here is “Cause for celebration!” and the answer will be something that is a cause for celebration',
-		fodder: 'Our fodder is “beer”, “heart”, and “once a week?”. We’ll use these words to form an answer as directed by the indicators.',
 		indicators: 'Our indicator is “Early”, “sounds like”, and “messed up”. One of them is a selection indicator, which tells us to focus on a particular part of a fodder. The other is an anagram indicator - it tells us that the letters of the neighbouring fodder are to be rearranged. Our final indicator is a homophone indicator, telling us to sound out the neighbouring fodder.'
+		fodder: 'Our fodder is “beer”, “heart”, and “once a week?”. We’ll use these words to form an answer as directed by the indicators.',
+		definition: 'The definition here is “Cause for celebration!” and the answer will be something that is a cause for celebration',
 	};
 
 	function updateCheck() {
@@ -236,7 +237,7 @@ PAGE = r'''<!doctype html>
 
 	check.addEventListener('click', () => {
 		const answer = cells.map(cell => cell.value).join('');
-		message.textContent = answer === 'ABCDEFGH' ? 'confetti.' : 'Not quite. Give it another go!';
+		message.textContent = answer === 'BIRTHDAY' ? 'confetti.' : 'Gandalf softly whispered, "You shall not pass." ';
 	});
 
 	updateCheck();
