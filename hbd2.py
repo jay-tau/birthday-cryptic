@@ -163,7 +163,7 @@ PAGE = r'''<!doctype html>
 	<p class="tagline">a birthday cryptic</p>
 	<section class="clue-card" aria-label="Today's cryptic clue">
 		<p class="clue-label">birthday clue</p>
-		<p class="clue">Private investigator vanishes while tampering with empirical evidence for God? (7)</p>
+		<p class="clue">Early beer sounds like a messed up heart once a week? Cause for celebration!(8)</p>
 	</section>
 	<div class="answer" role="group" aria-label="Your answer">
 		<input class="letter" aria-label="Letter 1" maxlength="1" autocomplete="off" autofocus>
@@ -192,9 +192,9 @@ PAGE = r'''<!doctype html>
 	const check = document.getElementById('check');
 	const hintOptions = document.getElementById('hint-options');
 	const hintTexts = {
-		definition: 'xxPLACEHOLDER1xx',
-		fodder: 'xxPLACEHOLDER2xx',
-		indicators: 'xxPLACEHOLDER3xx'
+		definition: 'The definition here is “Cause for celebration!” and the answer will be something that is a cause for celebration',
+		fodder: 'Our fodder is “beer”, “heart”, and “once a week?”. We’ll use these words to form an answer as directed by the indicators.',
+		indicators: 'Our indicator is “Early”, “sounds like”, and “messed up”. One of them is a selection indicator, which tells us to focus on a particular part of a fodder. The other is an anagram indicator - it tells us that the letters of the neighbouring fodder are to be rearranged. Our final indicator is a homophone indicator, telling us to sound out the neighbouring fodder.'
 	};
 
 	function updateCheck() {
