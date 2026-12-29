@@ -192,7 +192,7 @@ PAGE = r'''<!doctype html>
 	const check = document.getElementById('check');
 	const hintOptions = document.getElementById('hint-options');
 	const hintTexts = {
-		indicators: 'Our indicator is “before” and “mostly”. One of them is a position indicator, which tells us where a neighbouring fodder will be with respect to the other. The other is a selection indicator - telling us to consider a part of the fodder.'
+		indicators: 'Our indicator is “before” and “mostly”. One of them is a position indicator, which tells us where a neighbouring fodder will be with respect to the other. The other is a selection indicator - telling us to consider a part of the fodder.',
 		fodder: 'Our fodder here is “A gay party” and “stuffed”. We need to come up with alternate words for both of them and form an answer as directed by the indicators.',
 		definition: 'What a display of arrogance.',
 	};

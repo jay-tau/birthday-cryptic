@@ -193,7 +193,7 @@ PAGE = r'''<!doctype html>
 	const check = document.getElementById('check');
 	const hintOptions = document.getElementById('hint-options');
 	const hintTexts = {
-		indicators: 'Our indicator is “Early”, “sounds like”, and “messed up”. One of them is a selection indicator, which tells us to focus on a particular part of a fodder. The other is an anagram indicator - it tells us that the letters of the neighbouring fodder are to be rearranged. Our final indicator is a homophone indicator, telling us to sound out the neighbouring fodder.'
+		indicators: 'Our indicator is “Early”, “sounds like”, and “messed up”. One of them is a selection indicator, which tells us to focus on a particular part of a fodder. The other is an anagram indicator - it tells us that the letters of the neighbouring fodder are to be rearranged. Our final indicator is a homophone indicator, telling us to sound out the neighbouring fodder.',
 		fodder: 'Our fodder is “beer”, “heart”, and “once a week?”. We’ll use these words to form an answer as directed by the indicators.',
 		definition: 'The definition here is “Cause for celebration!” and the answer will be something that is a cause for celebration',
 	};
